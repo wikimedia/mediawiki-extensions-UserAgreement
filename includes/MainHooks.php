@@ -64,11 +64,18 @@ class MainHooks implements BeforePageDisplayHook {
 	 * @param Skin $skin Skin object that will be used to generate the page
 	 */
 	public function onBeforePageDisplay( $out, $skin ): void {
-		// get the current user's ID. It will be 0 if they are not logged in
-		$userId = $out->getContext()->getUser()->getId();
+		// get the current user
+		$user = $out->getContext()->getUser();
+		// userId will be 0 if they are not logged in
+		$userId = $user->getId();
 
 		// nothing to do if no user is logged in
 		if ( $userId === 0 ) {
+			return;
+		}
+
+		// check if user is exempt from user agreement
+		if ( $user->isAllowed( 'useragreement-exempt' ) ) {
 			return;
 		}
 

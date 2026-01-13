@@ -8,5 +8,7 @@
 	"useragreement-desc": "{{desc|name=User Agreement|url=https://www.mediawiki.org/wiki/Extension:User_Agreeent}}",
 	"useragreement": "{{notranslate}}\nUser agreement text to be displayed to the user (default is blank)",
 	"useragreement-dialog-message": "User acceptance button description to the user",
-	"apihelp-uaAcceptAgreement-summary": "{{doc-apihelp-summary|uaAcceptAgreement}}"
+	"apihelp-uaAcceptAgreement-summary": "{{doc-apihelp-summary|uaAcceptAgreement}}",
+	"right-useragreement-exempt": "{{doc-right|useragreement-exempt}}",
+	"action-useragreement-exempt": "{{doc-action|useragreement-exempt}}"
 }

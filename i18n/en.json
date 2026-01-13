@@ -7,5 +7,7 @@
 	"useragreement-desc": "Renders the user agreement after login.",
 	"useragreement": "",
 	"useragreement-dialog-message": "Yes, I agree",
-	"apihelp-uaAcceptAgreement-summary": "Accept the user agreement"
+	"apihelp-uaAcceptAgreement-summary": "Accept the user agreement",
+	"right-useragreement-exempt": "Skip the user agreement",
+	"action-useragreement-exempt": "skip the user agreement"
 }
