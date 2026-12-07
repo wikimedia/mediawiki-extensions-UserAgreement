@@ -1,10 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
-			"Banjo"
+			"Banjo",
+			"Toliño"
 		]
 	},
 	"useragreement-desc": "Amosa o acordo de usuario tralo inicio de sesión.",
 	"useragreement-dialog-message": "Si, estou de acordo",
-	"apihelp-uaAcceptAgreement-summary": "Aceptar o acordo de usuario"
+	"apihelp-uaAcceptAgreement-summary": "Aceptar o acordo de usuario",
+	"right-useragreement-exempt": "Omitir o acordo de usuario",
+	"action-useragreement-exempt": "omitir o acordo de usuario"
 }

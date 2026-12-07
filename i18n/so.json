@@ -6,5 +6,7 @@
 	},
 	"useragreement-desc": "Waxay soo bandhigtaa heshiiska isticmaalaha marka la soo galo.",
 	"useragreement-dialog-message": "Haa, waan ku raacsanahay",
-	"apihelp-uaAcceptAgreement-summary": "Aqbal heshiiska isticmaalaha"
+	"apihelp-uaAcceptAgreement-summary": "Aqbal heshiiska isticmaalaha",
+	"right-useragreement-exempt": "Ka gudub heshiiska isticmaalaha",
+	"action-useragreement-exempt": "ka gudub heshiiska isticmaalaha"
 }
