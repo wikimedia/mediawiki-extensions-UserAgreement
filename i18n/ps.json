@@ -6,5 +6,7 @@
 	},
 	"useragreement-desc": "له ننوتلو وروسته د کارن تړون وړاندې کوي.",
 	"useragreement-dialog-message": "هو، زه همغږی يم",
-	"apihelp-uaAcceptAgreement-summary": "کارن تړون ومنئ"
+	"apihelp-uaAcceptAgreement-summary": "کارن تړون ومنئ",
+	"right-useragreement-exempt": "کارن تړون نه تېرېدل",
+	"action-useragreement-exempt": "کارن تړون نه تېرېدل"
 }

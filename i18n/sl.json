@@ -6,5 +6,7 @@
 	},
 	"useragreement-desc": "Po prijavi prikaže uporabniški sporazum.",
 	"useragreement-dialog-message": "Da, soglašam",
-	"apihelp-uaAcceptAgreement-summary": "Soglašanje z uporabniškim sporazumom"
+	"apihelp-uaAcceptAgreement-summary": "Soglašanje z uporabniškim sporazumom",
+	"right-useragreement-exempt": "Preskočitev uporabniškega sporazuma",
+	"action-useragreement-exempt": "preskočitev uporabniškega sporazuma"
 }
