@@ -1,10 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
-			"Ykhwong"
+			"Ykhwong",
+			"Tensama0415"
 		]
 	},
 	"useragreement-desc": "로그인 후 사용자 동의를 제시합니다.",
 	"useragreement-dialog-message": "예, 동의합니다",
-	"apihelp-uaAcceptAgreement-summary": "사용자 동의 수락"
+	"apihelp-uaAcceptAgreement-summary": "사용자 동의 수락",
+	"right-useragreement-exempt": "사용자 동의 건너뛰기",
+	"action-useragreement-exempt": "사용자 동의 건너뛰기"
 }
