@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"useragreement-dialog-message": "جیا، میں متفق ہاں"
+	"useragreement-desc": "لاگ ان توں بعد ورتݨ آلا معاہدہ ݙکھاوے۔",
+	"useragreement-dialog-message": "جیا، میں متفق ہاں",
+	"apihelp-uaAcceptAgreement-summary": "ورتن آلا معاہدہ قبول کرو"
 }
